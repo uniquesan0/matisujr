@@ -186,5 +186,3 @@ matisujr.github.io/
 </body>
 </html>
 ```
-
-Ikiwa unataka design iwe dark mode, neon cyber style, au website iwe kama Kali Linux theme, niambie niboreshe. 😎
